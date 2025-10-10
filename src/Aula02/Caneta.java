@@ -9,20 +9,25 @@ public class Caneta {
     boolean tampada;
 
     void status() {
-        String isTampada = (this.tampada) ? "Sim" : "Não";
 
-        System.out.println(" Modelo: " + this.modelo + "\n Cor: " + this.cor + "\n Carga: " + this.carga + "% \n está tampada? " + isTampada + "\n");
+
+        System.out.println(" Modelo: " + this.modelo + "\n Cor: " + this.cor + "\n Carga: " + this.carga + "%");
 
     }
-
     //metodos
     void rabsicar(){
+        if(this.tampada) {
+            System.out.println("A caneta está tampada, tire a tampa para rabiscar");
+        }else {
+            System.out.println("Estou rabiscando");
+        }
 
     }
     void tampar() {
+       this.tampada = true;
 
     }
     void destampar() {
-
+        this.tampada = false;
     }
 }
